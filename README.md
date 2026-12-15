@@ -1,62 +1,79 @@
 <p align="center">
-  <img src="images/icon.png" width="100" alt="Значок Календаря PRO">
+  <img src="images/icon.png" width="100" alt="Calendar PRO app icon">
 </p>
-<h1 align="center">Календарь PRO</h1>
-<p align="center">Месяц и год в одном клике от строки меню Mac.</p>
-<h3 align="center"><a href="https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg">Скачать для macOS · Download DMG</a></h3>
+<h1 align="center">Calendar PRO</h1>
+<p align="center">Click today’s date in your Mac’s menu bar to see the month or explore the whole year.</p>
+<h3 align="center"><a href="https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg">Download for macOS (.dmg)</a></h3>
 <p align="center">
-  macOS 14+ · Apple Silicon и Intel · Русский / English<br>
-  <a href="https://github.com/6766626/CalendarPro/releases/latest">Последняя версия</a> ·
-  <a href="https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg.sha256">SHA-256</a> ·
-  <a href="#english">English</a>
+  macOS 14 or later · Apple silicon and Intel · English and Russian<br>
+  <a href="https://github.com/6766626/CalendarPro/releases/latest">Release notes</a> ·
+  <a href="https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg.sha256">SHA-256 checksum</a>
 </p>
 
 <p align="center">
-  <img src="images/month.png" width="44%" alt="Светлая тема, неделя с понедельника">
-  <img src="images/month-dark.png" width="44%" alt="Тёмная тема, неделя с воскресенья">
+  <img src="images/month.png" width="46%" alt="December 2026 in light mode with Monday as the first day of the week">
+  <img src="images/month-dark.png" width="46%" alt="December 2026 in dark mode with Sunday as the first day of the week">
 </p>
 
-Нажмите на сегодняшнее число в строке меню или нажмите **⌃⌥C**. Календарь откроет текущий месяц. Перелистывайте месяцы и годы двумя пальцами или стрелками **← →**. В режиме «Год» нажмите на дату, чтобы открыть нужный месяц.
+## Get started
 
-## Установка
+1. Open [CalendarPro.dmg](https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg) and drag the green calendar icon to **Applications**. If you’re updating, quit the previous version first.
+2. Launch the app from **Applications**. It appears under its Russian name in Finder. Look for today’s date in the menu bar.
+3. **Switch to English** by clicking the date, then the gear in the lower-right corner. Select **English** in the first row and click **Done**.
 
-1. Скачайте [CalendarPro.dmg](https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg) и откройте его.
-2. Перетащите «Календарь PRO» в «Программы». При обновлении сначала завершите предыдущую версию через правый клик по значку в строке меню.
-3. Откройте приложение из «Программ». В строке меню появится значок календаря с сегодняшним числом.
+The app works offline. It doesn’t ask for access to your events, contacts, or accounts.
 
-**Первый запуск.** Начиная с версии 1.3.1, приложение в DMG подписано сертификатом Developer ID Application компании STRONG THEORY UNIPESSOAL LDA и прошло нотариальную проверку Apple. При первом запуске macOS может попросить [подтвердить открытие приложения из интернета](https://support.apple.com/ru-ru/102445).
+## Browse the calendar
 
-## Как настроить календарь
+Each time you open Calendar PRO, it shows the current month. Today is green and weekends are red. Swipe with two fingers or use the arrow buttons to move between months. The grid stays the same height as you browse.
 
-Нажмите на шестерёнку или **⌘,**. В строке **«Начало недели»** выберите любой из семи дней. Настройка сохраняется для месяца и года. По умолчанию первым идёт понедельник. Суббота и воскресенье всегда выделены красным.
+Choose **Year** to see all 12 months. Click any date to open its month, or click **Today** to return to the current date.
 
-- Выберите один из пяти размеров от 192 до 640 пунктов.
-- Оставьте системную тему или включите светлую либо тёмную.
-- Задайте своё сочетание клавиш и при желании включите запуск при входе.
-- По умолчанию календарь остаётся открытым поверх других окон. Можно включить скрытие при клике вне окна.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/year-dark.png">
+    <img src="images/year.png" width="772" alt="Year view with all twelve months of 2026 and December 15 highlighted">
+  </picture>
+</p>
 
-Календарь работает локально. Он не запрашивает доступ к событиям, контактам или учётным записям.
+## Settings
 
-<details>
-<summary>Настройки</summary>
+Click the gear or press **⌘,** to open Settings.
 
-<img src="images/settings.png" width="448" alt="Выбор языка, темы, начала недели, размера и сочетания клавиш">
+- **Week starts on** lets you choose any day. The change applies to both views. Monday is the default.
+- **Appearance** follows macOS or stays in light or dark mode.
+- **Calendar size** offers five widths, from 192 to 640 points.
+- **Global shortcut** lets you change the keys that show or hide the calendar.
+- **Hide when clicking outside** closes the calendar when you click elsewhere. By default, it stays open.
+- **Open at login** puts the date in your menu bar each time you sign in.
 
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/settings-dark.png">
+    <img src="images/settings.png" width="448" alt="Calendar PRO settings with English selected and controls for appearance, first weekday, size, shortcut, and startup">
+  </picture>
+</p>
 
-<details>
-<summary>Обзор года / Year view</summary>
+## Keyboard shortcuts
 
-<img src="images/year.png" width="772" alt="Year view showing all twelve months">
+| Action | Shortcut |
+| --- | --- |
+| Show or hide the calendar from any app | ⌃⌥C (Control + Option + C) |
+| Switch to Month or Year | ⌘1 or ⌘2 |
+| Previous or next month or year | ← or → |
+| Previous or next day | ⌥← or ⌥→ |
+| Move one week up or down | ↑ or ↓ |
+| Go to today | ⌘T |
+| Open or close Settings | ⌘, |
+| Hide the calendar | Esc |
+| Quit | ⌘Q |
 
-</details>
+## Signing and verification
 
-## English
+Starting with version 1.3.1, the app inside the DMG is signed with the Developer ID Application certificate of **STRONG THEORY UNIPESSOAL LDA** and notarized by Apple. On first launch, macOS may [ask you to confirm that you want to open a downloaded app](https://support.apple.com/en-us/102445).
 
-**Календарь PRO** is a menu bar calendar for macOS 14 and later. [Download the universal DMG](https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg), open it, drag the app to Applications and launch it from there. If updating, quit the previous version first.
+To verify the download, save the [checksum file](https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg.sha256) in the same folder as the DMG and run this command from that folder.
 
-Starting with version 1.3.1, the app inside the DMG is signed with the Developer ID Application certificate of STRONG THEORY UNIPESSOAL LDA and notarized by Apple. When you first open it, macOS may [ask you to confirm the download](https://support.apple.com/en-us/102445).
-
-Click the date in the menu bar or press **Control + Option + C**. To switch to English, click the gear, choose **English** next to **Язык**, then click **Done**.
-
-Use **⌘1** for the month, **⌘2** for the year and **⌘T** for today. Swipe with two fingers or use the arrow keys to browse. Choose any first day under **Settings → Week starts on**. The app works offline and does not request access to events or contacts.
+```sh
+shasum -a 256 -c CalendarPro.dmg.sha256
+```
