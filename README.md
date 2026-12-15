@@ -17,9 +17,12 @@
 
 ## Get started
 
-1. Open [CalendarPro.dmg](https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg) and drag the green calendar icon to **Applications**. If you’re updating, quit the previous version first.
-2. Launch the app from **Applications**. It appears under its Russian name in Finder. Look for today’s date in the menu bar.
-3. **Switch to English** by clicking the date, then the gear in the lower-right corner. Select **English** in the first row and click **Done**.
+1. Open [CalendarPro.dmg](https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg) and drag **Calendar PRO** to **Applications**.
+2. Launch **Calendar PRO** from **Applications**. Click today’s date in the menu bar to open the calendar.
+
+**First launch.** Calendar PRO starts in Russian if Russian is the primary language of macOS. For every other language, it starts in English. You can change the language in **Settings → Language**. The app remembers your choice.
+
+**Upgrading from 1.3.x?** Quit the previous version first. The app now uses the name **Calendar PRO** in Finder. If your old copy has a Russian name, rename it to **Calendar PRO** before dragging in the new version, then choose **Replace**. Your saved preferences carry over. If you use **Open at login**, check that it’s enabled after the update.
 
 The app works offline. It doesn’t ask for access to your events, contacts, or accounts.
 
