@@ -24,7 +24,7 @@
 2. Перетащите «Календарь PRO» в «Программы». При обновлении сначала завершите предыдущую версию через правый клик по значку в строке меню.
 3. Откройте приложение из «Программ». В строке меню появится значок календаря с сегодняшним числом.
 
-**Первый запуск.** У приложения локальная подпись. Оно не подписано сертификатом Developer ID и не проходило нотариальную проверку Apple. Если macOS покажет предупреждение, ознакомьтесь с [рекомендациями Apple](https://support.apple.com/ru-ru/102445).
+**Первый запуск.** Начиная с версии 1.3.1, приложение в DMG подписано сертификатом Developer ID Application компании STRONG THEORY UNIPESSOAL LDA и прошло нотариальную проверку Apple. При первом запуске macOS может попросить [подтвердить открытие приложения из интернета](https://support.apple.com/ru-ru/102445).
 
 ## Как настроить календарь
 
@@ -55,7 +55,7 @@
 
 **Календарь PRO** is a menu bar calendar for macOS 14 and later. [Download the universal DMG](https://github.com/6766626/CalendarPro/releases/latest/download/CalendarPro.dmg), open it, drag the app to Applications and launch it from there. If updating, quit the previous version first.
 
-The app is locally signed and has not been signed with Developer ID or notarized by Apple. If macOS displays a warning, read [Apple’s guidance](https://support.apple.com/en-us/102445).
+Starting with version 1.3.1, the app inside the DMG is signed with the Developer ID Application certificate of STRONG THEORY UNIPESSOAL LDA and notarized by Apple. When you first open it, macOS may [ask you to confirm the download](https://support.apple.com/en-us/102445).
 
 Click the date in the menu bar or press **Control + Option + C**. To switch to English, click the gear, choose **English** next to **Язык**, then click **Done**.
 
